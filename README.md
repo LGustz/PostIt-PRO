@@ -6,8 +6,6 @@ Aplicativo desktop local para Windows, com painel de gerenciamento, até sete ja
 
 ```powershell
 cd caminho\para\PostItPro
-py -3.14 -m venv .venv
-.\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 python main.py
